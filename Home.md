@@ -12,6 +12,6 @@ For example : ```https://color.adobe.com/fairburn-ings-color-theme-5839110/```
 
 ![BlenderAddonKuler-Url](https://i.imgur.com/sycyQXg.png)
 
-Finally, you will find your imported pallete in the list.
+Finally, you will find your imported pallette in the list.
 
 ![BlenderAddonKuler-Palette](https://i.imgur.com/UPFFOFU.png)
